@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>SnowBros Shoveling Co.</title>
+<style>
+  :root{--accent:#1f6feb;--bg:#f7fbff;--card:#ffffff;--muted:#666;}
+  *{box-sizing:border-box;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial}
+  body{margin:0;background:var(--bg);color:#111;line-height:1.4}
+  header{background:linear-gradient(180deg,#eaf4ff,white);padding:36px 16px;text-align:center}
+  .container{max-width:980px;margin:0 auto;padding:20px}
+  h1{margin:0 0 8px;font-size:28px}
+  p.lead{margin:0;color:var(--muted)}
+  .hero-cta{margin-top:16px}
+  .btn{display:inline-block;padding:10px 16px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:20px}
+  .card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 4px 10px rgba(20,30,50,0.05)}
+  table{width:100%;border-collapse:collapse}
+  table th, table td{padding:8px;text-align:left;border-bottom:1px solid #eee}
+  footer{margin-top:30px;padding:20px;text-align:center;color:var(--muted);font-size:14px}
+  @media(min-width:800px){h1{font-size:34px}}
+</style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>❄️ SnowBros Shoveling Co.</h1>
+      <p class="lead">Local teens clearing driveways, walkways & steps in [Your Area]. Fast & reliable.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#book">Book a Job</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="grid">
+      <div class="card">
+        <h3>Services & Pricing</h3>
+        <table>
+          <thead><tr><th>Service</th><th>Price</th></tr></thead>
+          <tbody>
+            <tr><td>Driveway (up to 2-car)</td><td>$20–$30</td></tr>
+            <tr><td>Walkway & Steps</td><td>+$10</td></tr>
+            <tr><td>Salting / De-icing</td><td>+$5</td></tr>
+            <tr><td>Full Package</td><td>$35–$40</td></tr>
+          </tbody>
+        </table>
+        <p style="color:var(--muted);font-size:13px;margin-top:8px">Add $5–$10 for >10cm snow depth.</p>
+      </div>
+
+      <div class="card" id="book">
+        <h3>Book a Job</h3>
+        <p>Use the form below to request a job. We'll confirm by text.</p>
+        <!-- Replace the src with your Google Form embed link -->
+        <iframe src="https://docs.google.com/forms/d/e/YOUR_FORM_ID/viewform?embedded=true" width="100%" height="600" style="border:0">Loading…</iframe>
+      </div>
+
+      <div class="card">
+        <h3>About Us</h3>
+        <p>Hi — we’re <strong>[Your Name]</strong> and <strong>[Partner Name]</strong>, two 15-year-olds who clear snow for neighbors in [Your Area]. We show up early and work fast.</p>
+        <p style="margin-top:8px"><strong>Contact:</strong> [Your Phone] • [Optional: Email]</p>
+      </div>
+
+      <div class="card">
+        <h3>Service Area</h3>
+        <p>We serve: [Your neighborhoods or postal codes].</p>
+        <!-- Replace the src with Google Maps embed for your area -->
+        <iframe src="https://www.google.com/maps/embed?pb=YOUR_MAP_EMBED_PB" width="100%" height="240" style="border:0;"></iframe>
+      </div>
+    </section>
+
+    <section style="margin-top:20px" class="card">
+      <h3>How it Works</h3>
+      <ol>
+        <li>Book online or text us after a storm.</li>
+        <li>We confirm arrival time in the morning.</li>
+        <li>We clear snow and salt if requested.</li>
+        <li>Pay by cash or e-transfer.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> SnowBros Shoveling Co. — Phone: [Your Phone] — Serving [Your Area]
+  </footer>
+
+<script>document.getElementById('year').textContent = (new Date()).getFullYear();</script>
+</body>
+</html>
+
